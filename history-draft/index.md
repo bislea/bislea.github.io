@@ -4,7 +4,7 @@ sitemap: false
 ---
 > **Draft for review only.** This temporary page merges the pay parity and court case events into the laboratory cadre history. Points marked *(new)* are additions; all other points are unchanged from the [current history page](/history/). This page will be removed after review. Links marked *(access on request)* open only for members with access to the BISLEA folder.
 
-### Video summary (draft, 6 min, computer-generated voice-over)
+### Video summary (draft, 7 min, computer-generated voice-over)
 
 <video controls preload="metadata" style="width:100%;max-width:960px;" src="/history-draft/lab-cadre-history-draft.mp4">
   Your browser cannot play this video. <a href="/history-draft/lab-cadre-history-draft.mp4">Download the video</a>.
