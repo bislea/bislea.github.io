@@ -4,6 +4,12 @@ sitemap: false
 ---
 > **Draft for review only.** This temporary page merges the pay parity and court case events into the laboratory cadre history. Points marked *(new)* are additions; all other points are unchanged from the [current history page](/history/). This page will be removed after review.
 
+### Video summary (draft, 6 min, computer-generated voice-over)
+
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="/history-draft/lab-cadre-history-draft.mp4">
+  Your browser cannot play this video. <a href="/history-draft/lab-cadre-history-draft.mp4">Download the video</a>.
+</video>
+
 ## Historically the staff posted in laboratory have been struggling to get the pay parity with other scientific organization's scientific support staff. 
 See the efforts made by BISLEA's teams and members over the years, from the archives of BISLEA. 
 
