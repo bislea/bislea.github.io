@@ -21,6 +21,5 @@ Please visit our useful pages related to [day to day note writing](https://docs.
 [Lease accommodation policy](https://bislea.github.io/lease),\
 [NPS related](https://bislea.github.io/nps),\
 [Medical benefits](https://bislea.github.io/medical),\
-
 Know about [BIS laboratory cadre promotion struggle history](https://bislea.github.io/history)
 
