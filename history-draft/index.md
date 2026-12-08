@@ -13,7 +13,7 @@ sitemap: false
 ## Historically the staff posted in laboratory have been struggling to get the pay parity with other scientific organization's scientific support staff. 
 See the efforts made by BISLEA's teams and members over the years, from the archives of BISLEA. 
 
-### Laboratory cadre: pay parity and creation of LTO-A & LTO-B posts
+### Laboratory cadre history, struggle for pay parity with other scientific organization for support staff and better promotional avenues.
 
 1.	**Before 01-01-1986 (3rd Pay Commission)**, Technical Assistants (Lab) and Assistants/Stenographers of the administration cadre were in the same pay scale. The Supreme Court later recorded that up to 01-01-1986 they were "treated alike". *(new)* <span style="font-size:0.85em">Reference: [Supreme Court order 15-09-2011](https://drive.google.com/file/d/1U17mUE7IdK_xZn_QC_TTHsnQ1yQWCDbA/view) · [Delhi HC judgment 24-11-2006](https://www.casemine.com/judgement/in/56090beee4b0149711175bf2) </span>
 2.	**From 01-01-1986 (4th Pay Commission)**, BIS placed Technical Assistants in Rs. 1400-2600, while Assistants/Stenographers were later given the higher scale of Rs. 1640-2900 from the same date. Parity with the administration cadre was broken. *(new)* <span style="font-size:0.85em">Reference: [Supreme Court order 15-09-2011](https://drive.google.com/file/d/1U17mUE7IdK_xZn_QC_TTHsnQ1yQWCDbA/view) · [Delhi HC judgment 24-11-2006](https://www.casemine.com/judgement/in/56090beee4b0149711175bf2) </span>
