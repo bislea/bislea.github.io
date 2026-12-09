@@ -17,5 +17,5 @@ Please click following links to collaborate to BISLEA office work. Some of links
 10. Content for website [kindly add as suggestion](https://docs.google.com/document/d/13iAfOgis4w0W_XjJfwM7FIzv0PGiZoDokq6tidSwIm8/edit)
 11. [List of books for knowledge sharing](https://docs.google.com/spreadsheets/d/1tPMdQtoHjdw9kbtnXVdxvRLjqhDh5BRi8wFU3eO57to/edit#gid=0)
 12. [Address of various offices in printable format](https://docs.google.com/spreadsheets/d/1VhP2qGA_uFc1LFY5CdRxBb9vANqAnzSi/edit#gid=1844763315)
-13. Day to day note writing guide](https://bislea.github.io/note), [Medical guide direct link](https://bislea.github.io/medical)
+13. [Day to day note writing guide](https://bislea.github.io/note), [Medical guide direct link](https://bislea.github.io/medical)
 
