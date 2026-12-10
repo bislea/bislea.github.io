@@ -8,7 +8,7 @@ Our members(BIS Employees) are eligible for the medical facilities as per CGHS r
 
 1. [Format for AMA declaration](https://docs.google.com/document/d/1HVlokh0xH_K7-ZZ5nbZUywzMejflrDmphuvqNrgHaPs/edit)
 2. [CGHS hospitals diagnostic center search portal](https://cghs.mohfw.gov.in/AHIMSG5/hissso/Login?slug=cghs-empanelled-hcos-details)
-3. [CGHS rate list](https://cghs.mohfw.gov.in/AHIMSG5/hissso/Login?slug=rate-list)
+3. [CGHS rate list search](https://cghs.mohfw.gov.in/AHIMSG5/hissso/Login?slug=rate-list), [CGHS rate list PDF 2025](https://www.csir.res.in/sites/default/files/2025-10/cghs_rates.pdf)
 4. [CGHS Empanelled hospitals NCR region](https://www.bis.gov.in/index.php/pensioners/)
 5. [Cashless treatment prior approval form](https://drive.google.com/file/d/17rOEhCeqKdiKsUK5sXercjDr12RaoIlv/view?usp=share_link)
 6. [Ward entitlement](https://drive.google.com/file/d/18jWTHTiakyLK4a9jD_YH6eCUCrwqz-hr/view?usp=share_link)
